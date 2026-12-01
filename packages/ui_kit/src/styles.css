@@ -1,0 +1,24 @@
+:root {
+  --shopy-canvas: #f8fafc;
+  --shopy-surface: #ffffff;
+  --shopy-surface-muted: #f1f5f9;
+  --shopy-chrome: #0f172a;
+  --shopy-chrome-elevated: #1e293b;
+  --shopy-primary: #1e3a8a;
+  --shopy-primary-hover: #1d4ed8;
+  --shopy-emerald: #047857;
+  --shopy-emerald-soft: #ecfdf5;
+  --shopy-ochre: #b45309;
+  --shopy-ochre-ink: #92400e;
+  --shopy-ochre-soft: #fffbeb;
+  --shopy-crimson: #b91c1c;
+  --shopy-crimson-soft: #fef2f2;
+  --shopy-border: #cbd5e1;
+  --shopy-ink: #0f172a;
+  --shopy-ink-muted: #475569;
+}
+
+.shopy-tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
