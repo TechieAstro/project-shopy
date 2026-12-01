@@ -1,0 +1,26 @@
+services:
+  shopy-postgres:
+    build:
+      context: ./postgres
+      dockerfile: Dockerfile
+    container_name: shopy-postgres-17
+    environment:
+      POSTGRES_DB: shopy_db
+      POSTGRES_USER: shopy_admin
+      POSTGRES_PASSWORD: shopy_dev_local_only
+      TZ: Africa/Nairobi
+      PGTZ: Africa/Nairobi
+    ports:
+      - "${SHOPY_PG_PORT:-5433}:5432"
+    volumes:
+      - shopy_pg17_data:/home/postgres/pgdata/data
+      - ../../db/migrations:/docker-entrypoint-initdb.d/migrations:ro
+      - ../../db/rls:/docker-entrypoint-initdb.d/rls:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shopy_admin -d shopy_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  shopy_pg17_data:
