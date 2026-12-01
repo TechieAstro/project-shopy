@@ -1,0 +1,180 @@
+{
+  "rust_sim_duration_s": 0.42,
+  "rust_metrics": {
+    "dukas_mapped": 150,
+    "b2c_orders_simulated": 700,
+    "b2b_cycles_simulated": 30,
+    "ev_riders_active": 20,
+    "ev_max_observed_payload_grams": 36288,
+    "ev_max_observed_volume_ml": 19048,
+    "ev_min_observed_soc_pct": 77.93,
+    "routing_latency_us": {
+      "samples": 25,
+      "p50_us": 6042,
+      "p95_us": 6710,
+      "p99_us": 6762,
+      "max_us": 7354
+    },
+    "ledger_latency_us": {
+      "samples": 1400,
+      "p50_us": 25,
+      "p95_us": 40,
+      "p99_us": 57,
+      "max_us": 213
+    },
+    "unit_economics": {
+      "sub_250_order_count": 420,
+      "sub_250_avg_basket_cents": 16719,
+      "sub_250_pooled_delivery_fee_cents": 1500,
+      "sub_250_platform_commission_cents": 250,
+      "sub_250_ev_variable_cost_per_order_cents": 713,
+      "sub_250_payment_processing_cents": 120,
+      "sub_250_net_contribution_margin_cents": 917,
+      "peak_wave_avg_drops_per_loop": 9.333333333333334,
+      "control_avg_basket_cents": 31566,
+      "shopy_avg_basket_cents": 27928,
+      "h1_price_compression_pct": 11.525058607362352,
+      "h1_duka_gross_margin_pct": 18.501841922166935
+    },
+    "chaos_checks": {
+      "solo_sub250_routing_held_ok": true,
+      "solo_sub250_escrow_rejected_ok": true,
+      "duplicate_mpesa_callbacks_idempotent_count": 50,
+      "offline_blackout_merkle_events_replayed": 56,
+      "merkle_audit_chain_verified": true,
+      "dispute_30m_reversals_count": 12,
+      "expired_dispute_rejected_ok": true,
+      "cash_credit_diversion_rejected_ok": true,
+      "double_entry_global_sum_cents": 0,
+      "total_journal_postings": 1443,
+      "total_ledger_volume_cents": 19549686,
+      "cak_rrp_matching_invariant_ok": true
+    }
+  },
+  "ml_metrics": {
+    "h2_approached_dukas": 240,
+    "h2_onboarded_dukas": 160,
+    "h2_onboarding_pct": 66.67,
+    "h2_retained_60d": 139,
+    "h2_retention_60d_pct": 86.88,
+    "h4_approved_facilities": 104,
+    "h4_hitl_pending_24h": 46,
+    "h4_repaid_on_time": 104,
+    "h4_par30_defaults": 0,
+    "h4_ontime_repayment_pct": 100.0,
+    "h4_par30_pct": 0.0,
+    "h4_max_treeshap_additive_err": 4.884981308350689e-15,
+    "h4_total_principal_cents": 895685437,
+    "forecaster_sample_48h_stockout_prob": 0.2926,
+    "h5_edge_cv_cal_mae": 0.006719,
+    "h5_edge_cv_14d_purge_pin_ok": true,
+    "h5_variance_pre": 0.6797,
+    "h5_variance_post": 0.2228,
+    "h5_shrinkage_variance_reduction_pct": 67.22
+  },
+  "pg_rls": {
+    "pg_rls_exec_rc": 0,
+    "pg_rls_output": "0",
+    "pg_rls_cross_duka_isolated": true,
+    "duration_s": 0.141
+  },
+  "suites": [
+    {
+      "name": "C17 crypto_vault (ASan/UBSan CTest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.22
+    },
+    {
+      "name": "C17 crypto_vault (Valgrind Memcheck)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.21
+    },
+    {
+      "name": "C++23 simd_math (ASan/UBSan CTest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.04
+    },
+    {
+      "name": "C++23 simd_math (Valgrind Memcheck)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.02
+    },
+    {
+      "name": "C++23 edge_cv (ASan/UBSan CTest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.44
+    },
+    {
+      "name": "C++23 edge_cv (Valgrind Memcheck)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.2
+    },
+    {
+      "name": "Rust ledger_escrow (cargo test --release)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 1.41
+    },
+    {
+      "name": "Rust routing_engine (cargo test --release)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.38
+    },
+    {
+      "name": "Go gateway_integrations (go test -race)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.36
+    },
+    {
+      "name": "Python ml (pytest Phase 6)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 4.14
+    },
+    {
+      "name": "TS @shopy/ui-kit (vitest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 1.04
+    },
+    {
+      "name": "TS Portal 1 duka_pos_pwa (vitest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 2.3
+    },
+    {
+      "name": "TS Portal 2 ward_control_tower (vitest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 1.88
+    },
+    {
+      "name": "TS Portal 3 producer_console (vitest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 1.92
+    },
+    {
+      "name": "TS Portal 4 consumer_portal (vitest)",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 2.44
+    },
+    {
+      "name": "PostgreSQL 17 Schema/RLS/Kadogo & Escrow Tests",
+      "rc": 0,
+      "passed": true,
+      "duration_s": 0.56
+    }
+  ],
+  "report_path": "/home/techie/projects/project-shopy/docs/audit/ZIMMERMAN_SIMULATION_REPORT.md"
+}

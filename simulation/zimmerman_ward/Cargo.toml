@@ -1,0 +1,14 @@
+[package]
+name = "shopy_zimmerman_sim"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic Phase 8 Zimmerman Ward 24h simulation and chaos test harness"
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+shopy_ledger_escrow = { path = "../../services/ledger_escrow" }
+shopy_routing_engine = { path = "../../services/routing_engine" }
+uuid = { version = "1.10", features = ["v4"] }
