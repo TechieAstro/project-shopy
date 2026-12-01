@@ -1,0 +1,26 @@
+{
+  "biometric_facial_recognition": false,
+  "calibration_mae": 0.006719,
+  "classes": {
+    "1": "SHELF_MOTION",
+    "2": "HAND_REACH",
+    "3": "TILL_ACTIVITY"
+  },
+  "input_shape": [
+    1,
+    1,
+    120,
+    160
+  ],
+  "odpc_recorded_media_compliant": true,
+  "onnx_filename": "shelf_motion_int8.onnx",
+  "onnx_sha256": "1316d3932197e99506d3f04475bba4c309d02943b06343f6f7d61adb1e38e3c3",
+  "quantization": "INT8_QLINEAR_CONV",
+  "retention_days_allowed_range": [
+    14,
+    30
+  ],
+  "schema": "shopy-edge-cv-model-manifest-v1",
+  "shopycv1_filename": "shelf_motion_int8.shopycv1",
+  "shopycv1_sha256": "20fb24114dd64243174f4192a99d06693ee9795e20bcf19856e43cf3d9a3e7a2"
+}
