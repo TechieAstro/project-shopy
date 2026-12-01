@@ -5,6 +5,7 @@
   "workspaces": [
     "packages/ui_kit",
     "apps/duka_pos_pwa",
-    "apps/ward_control_tower"
+    "apps/ward_control_tower",
+    "apps/producer_console"
   ]
 }
