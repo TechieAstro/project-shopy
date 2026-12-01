@@ -1,0 +1,5 @@
+/home/techie/projects/project-shopy/core/crypto_vault/build-valgrind/CMakeFiles/shopy_crypto_vault.dir
+/home/techie/projects/project-shopy/core/crypto_vault/build-valgrind/CMakeFiles/test_crypto_vault.dir
+/home/techie/projects/project-shopy/core/crypto_vault/build-valgrind/CMakeFiles/test.dir
+/home/techie/projects/project-shopy/core/crypto_vault/build-valgrind/CMakeFiles/edit_cache.dir
+/home/techie/projects/project-shopy/core/crypto_vault/build-valgrind/CMakeFiles/rebuild_cache.dir

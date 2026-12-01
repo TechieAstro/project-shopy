@@ -1,0 +1,25 @@
+Start testing: Dec 01 14:27 EAT
+----------------------------------------------------------
+1/1 Testing: crypto_vault_unit_tests
+1/1 Test: crypto_vault_unit_tests
+Command: "/home/techie/projects/project-shopy/core/crypto_vault/build-asan/test_crypto_vault"
+Directory: /home/techie/projects/project-shopy/core/crypto_vault/build-asan
+"crypto_vault_unit_tests" start time: Dec 01 14:27 EAT
+Output:
+----------------------------------------------------------
+[PASS] test_init_and_primitives
+[PASS] test_ed25519_rfc8032_and_manifests
+[PASS] test_aes256gcm_and_chacha20poly1305
+[PASS] test_argon2id_kdf
+[PASS] test_merkle_domain_separation_and_exhaustive_proofs
+[PASS] test_audit_chain_fork_tamper_detection
+Summary: 6/6 tests passed.
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"crypto_vault_unit_tests" end time: Dec 01 14:27 EAT
+"crypto_vault_unit_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 01 14:27 EAT

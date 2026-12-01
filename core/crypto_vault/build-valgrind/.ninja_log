@@ -1,0 +1,9 @@
+# ninja log v5
+2	130	1796124482023169856	CMakeFiles/shopy_crypto_vault.dir/src/vault_kdf.c.o	5344a4a25d0a7c2b
+2	138	1796124482031358897	CMakeFiles/shopy_crypto_vault.dir/src/vault_ed25519.c.o	55427968463fe79d
+3	196	1796124482089200807	CMakeFiles/test_crypto_vault.dir/tests/test_crypto_vault.c.o	99b5828aeea750ad
+2	202	1796124482095183391	CMakeFiles/shopy_crypto_vault.dir/src/vault_merkle.c.o	90c910a552e42421
+1	202	1796124482095183391	CMakeFiles/shopy_crypto_vault.dir/src/vault_init.c.o	cd75b266aa57f894
+2	212	1796124482103098724	CMakeFiles/shopy_crypto_vault.dir/src/vault_aead.c.o	e0403a4b87d97b2c
+212	313	1796124482202135253	libshopy_crypto_vault.a	4f9998583fe2e413
+313	375	1796124482267318589	test_crypto_vault	1d2a4665a27e0711
