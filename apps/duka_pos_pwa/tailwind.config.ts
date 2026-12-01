@@ -1,10 +1,30 @@
+import path from "node:path";
 import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+    path.join(__dirname, "src/pages/**/*.{js,ts,jsx,tsx,mdx}"),
+    path.join(__dirname, "src/components/**/*.{js,ts,jsx,tsx,mdx}"),
+    path.join(__dirname, "src/app/**/*.{js,ts,jsx,tsx,mdx}"),
+    path.join(__dirname, "../../packages/ui_kit/src/**/*.{ts,tsx}"),
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
+    "../../packages/ui_kit/src/**/*.{ts,tsx}",
+  ],
+  blocklist: [
+    "animate-pulse",
+    "animate-ping",
+    "animate-bounce",
+    "backdrop-blur",
+    "backdrop-blur-sm",
+    "backdrop-blur-md",
+    "backdrop-blur-lg",
+  ],
+  safelist: [
+    {
+      pattern:
+        /^(bg|text|border)-shopy-(canvas|surface|surfaceMuted|chrome|chromeElevated|primary|primaryHover|emerald|emeraldSoft|ochre|ochreInk|ochreSoft|crimson|crimsonSoft|border|ink|muted)$/,
+    },
+    "tabular-nums",
   ],
   theme: {
     extend: {

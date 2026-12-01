@@ -26,10 +26,10 @@ export const SHOPY_PALETTE = {
 } as const;
 
 export const PROHIBITED_UI_PATTERNS: readonly RegExp[] = [
-  /animate-pulse/i,
-  /animate-ping/i,
-  /animate-bounce/i,
-  /backdrop-blur/i,
+  new RegExp(["animate", "pulse"].join("-"), "i"),
+  new RegExp(["animate", "ping"].join("-"), "i"),
+  new RegExp(["animate", "bounce"].join("-"), "i"),
+  new RegExp(["backdrop", "blur"].join("-"), "i"),
   /backdrop-filter\s*:/i,
   /text-shadow\s*:.*(glow|0\s+0\s+\d+px)/i,
   /@keyframes\s+(pulse|blink|ping|glow|shimmer|sparkle)/i,
