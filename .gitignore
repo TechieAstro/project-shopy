@@ -1,8 +1,7 @@
-build*/
 **/build*/
-target/
-node_modules/
 .next/
-__pycache__/
-.venv/
 .pytest_cache/
+.venv/
+build*/
+node_modules/
+target/
